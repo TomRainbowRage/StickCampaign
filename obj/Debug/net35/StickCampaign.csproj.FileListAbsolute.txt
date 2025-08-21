@@ -1,0 +1,17 @@
+C:\Users\tomra\StickCampaign\bin\Debug\net35\StickCampaign.dll
+C:\Users\tomra\StickCampaign\bin\Debug\net35\StickCampaign.pdb
+C:\Users\tomra\StickCampaign\bin\Debug\net35\Assembly-CSharp.dll
+C:\Users\tomra\StickCampaign\bin\Debug\net35\UnityEngine.UI.dll
+C:\Users\tomra\StickCampaign\bin\Debug\net35\TextMeshPro-1.0.55.56.0b9.dll
+C:\Users\tomra\StickCampaign\bin\Debug\net35\Assembly-CSharp-firstpass.dll
+C:\Users\tomra\StickCampaign\bin\Debug\net35\Lidgren.Network.dll
+C:\Users\tomra\StickCampaign\bin\Debug\net35\UnityEngine.Analytics.dll
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.csproj.AssemblyReference.cache
+C:\Users\tomra\StickCampaign\obj\Debug\net35\PluginInfo.cs
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.AssemblyInfoInputs.cache
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.AssemblyInfo.cs
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.csproj.CoreCompileInputs.cache
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.csproj.CopyComplete
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.dll
+C:\Users\tomra\StickCampaign\obj\Debug\net35\StickCampaign.pdb
